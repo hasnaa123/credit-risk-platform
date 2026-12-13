@@ -53,8 +53,7 @@
 - BR-24: Each allocated amount must be greater than zero. The same
   (payment, installment) pair appears at most once.
 - BR-25: The total allocated from a payment cannot exceed the payment amount.
-- BR-26: The total allocated to an installment cannot exceed its
-  scheduled amount.
+- BR-26: The total allocated to an installment cannot exceed its scheduled amount.
 - BR-27: Payments are allocated to the oldest unpaid installment first (FIFO).
 
 ## Excess Payments
