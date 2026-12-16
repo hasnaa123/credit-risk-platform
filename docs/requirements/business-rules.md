@@ -5,6 +5,9 @@
 - BR-02: Customers must be at least 18 years old.
 - BR-03: Monthly income cannot be negative.
 - BR-04: Email is optional, but if provided it must be unique.
+- BR-33: A national ID has 8 to 11 characters.
+- BR-34: An email, when provided, must have a valid format.
+- BR-35: Full name and national ID cannot be blank.
 
 ## Loan Products
 - BR-05: The bank sells Personal and Auto loans.
