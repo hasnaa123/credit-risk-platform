@@ -13,6 +13,12 @@
 - BR-05: The bank sells Personal and Auto loans.
 - BR-06: Each product has a minimum and maximum amount and a minimum and
   maximum term in months. A minimum can never exceed its maximum.
+- BR-36: A product type has a unique code and a unique name.
+- BR-37: Product type code and name cannot be blank.
+- BR-38: Product amounts and terms must be greater than zero.
+- BR-39: Product names are unique and cannot be blank.
+- BR-40: Every product belongs to exactly one product type.
+- BR-41: A product type code has exactly 8 characters and is uppercase.
 
 ## Loan Applications
 - BR-07: A customer applies for one product, requesting a positive amount
