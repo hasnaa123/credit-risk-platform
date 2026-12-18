@@ -9,6 +9,7 @@ erDiagram
 
     CUSTOMER ||--o{ LOAN_APPLICATION : submits
     LOAN_PRODUCT ||--o{ LOAN_APPLICATION : offers
+    LOAN_PRODUCT ||--o{ PRODUCT_TYPE : has
     ANALYST ||--o{ CREDIT_ASSESSMENT : assesses
     LOAN_APPLICATION ||--o| CREDIT_ASSESSMENT : receives
     LOAN_APPLICATION ||--o| LOAN : becomes
@@ -26,16 +27,26 @@ erDiagram
         text email UK
         timestamp created_at
     }
+    PRODUCT_TYPE {
+        bigint tyoe_id PK
+        text type_code
+        text type_name
+        text description
+        timestamp created_at
+    }
+
 
     LOAN_PRODUCT {
         bigint product_id PK
-        text product_type
+        bigint type_id
         decimal minimum_amount
         decimal maximum_amount
         int minimum_term_months
         int maximum_term_months
         timestamp created_at
     }
+
+    
 
     LOAN_APPLICATION {
         bigint application_id PK
