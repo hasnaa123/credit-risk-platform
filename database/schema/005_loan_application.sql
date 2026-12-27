@@ -10,6 +10,7 @@ CREATE TABLE loan_application (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
     CONSTRAINT fk_loan_application_customer FOREIGN KEY (customer_id) REFERENCES customer(customer_id) ON DELETE RESTRICT,
     CONSTRAINT fk_loan_application_product FOREIGN KEY (product_id) REFERENCES loan_product(product_id) ON DELETE RESTRICT,
+    CONSTRAINT uq_loan_application_id_status UNIQUE (application_id, status),
     CONSTRAINT ck_loan_application_requested_amount_positive CHECK (requested_amount > 0),
     CONSTRAINT ck_loan_application_requested_term_positive CHECK (requested_term_months > 0),
     CONSTRAINT ck_rejection_reason_not_blank CHECK (
